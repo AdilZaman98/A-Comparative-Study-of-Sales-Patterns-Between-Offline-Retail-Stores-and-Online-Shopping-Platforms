@@ -1,0 +1,2 @@
+# A-Comparative-Study-of-Sales-Patterns-Between-Offline-Retail-Stores-and-Online-Shopping-Platforms
+A comparative study of sales patterns between offline retail stores and online shopping platforms highlights key differences in consumer behavior. Offline stores rely on physical visits and peak during weekends and festivals, while online platforms operate 24/7, driven by digital marketing, convenience, and personalized offers.
